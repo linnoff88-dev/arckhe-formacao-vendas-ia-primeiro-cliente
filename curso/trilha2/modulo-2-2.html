@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Módulo 2.2 — Precificaçêo e o primeiro dólar | Do Zero ao Primeiro Cliente de IA</title>
@@ -60,7 +61,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -79,10 +80,10 @@
     .dark body { background-color: #111827; }
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #FACC15; padding: .5rem 1rem; border-radius: .5rem; }
+    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #6C67BD; padding: .5rem 1rem; border-radius: .5rem; }
     .skip:focus { left: .5rem; top: .5rem; }
     [id] { scroll-margin-top: 88px; }
-    :focus-visible { outline: 3px solid var(--accent-2, #38bdf8); outline-offset: 2px; }
+    :focus-visible { outline: 3px solid var(--accent-2, #697B93); outline-offset: 2px; }
 
     html:not(.dark) body { background-color: #f8fafc; }
     html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
@@ -106,20 +107,20 @@
     html:not(.dark) .bg-blue-900\/20 { background-color: rgba(37, 99, 235, 0.08); }
     html:not(.dark) .text-purple-400 { color: #7c3aed; }
     html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .bg-red-900\/20 { background-color: rgba(220, 38, 38, 0.08); }
     html:not(.dark) .border-red-500\/30 { border-color: rgba(220, 38, 38, 0.25); }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
     .dark .border-dark-600 { border-color: #374151; }
@@ -134,7 +135,7 @@
     }
   </style>
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#FACC15;color:#0c0c10;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/ style="color:#0c0c10;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#6C67BD;color:#0a0a14;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/ style="color:#0a0a14;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
 
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
@@ -230,7 +231,7 @@
                 <pattern id="m22-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#3b82f6" opacity="0.12"/></pattern>
               </defs>
               <rect x="0" y="0" width="1000" height="240" fill="url(#m22-grid)"/>
-              <path d="M60,205 L940,45" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="9 9" opacity="0.45" fill="none"/>
+              <path d="M60,205 L940,45" stroke="#697B93" stroke-width="1.8" stroke-dasharray="9 9" opacity="0.45" fill="none"/>
               <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
                 <rect x="40" y="176" width="150" height="46" rx="10" fill="#0d1b2e" stroke="#60a5fa" stroke-width="2"/><text x="115" y="197" text-anchor="middle" fill="#bfdbfe">US$ 50/h</text><text x="115" y="213" text-anchor="middle" fill="#93c5fd" font-size="11">agenda cheia</text>
                 <rect x="230" y="140" width="150" height="46" rx="10" fill="#0d1b2e" stroke="#60a5fa" stroke-width="2"/><text x="305" y="161" text-anchor="middle" fill="#bfdbfe">US$ 100/h</text><text x="305" y="177" text-anchor="middle" fill="#93c5fd" font-size="11">agenda cheia</text>
@@ -463,7 +464,7 @@ Regra: se faltar informaçêo essencial, pergunte antes de supor.</pre>
                 <filter id="m22b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
               </defs>
               <rect x="0" y="0" width="1000" height="230" fill="url(#m22b-grid)"/>
-              <g filter="url(#m22b-glow)"><rect x="70" y="30" width="240" height="150" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2" opacity="0.5"/></g>
+              <g filter="url(#m22b-glow)"><rect x="70" y="30" width="240" height="150" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="2" opacity="0.5"/></g>
               <path d="M80,60 L300,66 C420,74 460,140 620,158 C760,172 850,176 950,178" fill="none" stroke="#60a5fa" stroke-width="3"/>
               <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
                 <text x="190" y="205" text-anchor="middle" fill="#bfe6ff">poucos sabem</text>
@@ -472,7 +473,7 @@ Regra: se faltar informaçêo essencial, pergunte antes de supor.</pre>
                 <text x="60" y="55" fill="#bfdbfe" font-size="12">preço</text>
                 <text x="960" y="196" text-anchor="end" fill="#93c5fd" font-size="12">tempo</text>
               </g>
-              <circle cx="190" cy="63" r="7" fill="#0e1b26" stroke="#38bdf8" stroke-width="3"/>
+              <circle cx="190" cy="63" r="7" fill="#0e1b26" stroke="#697B93" stroke-width="3"/>
               <circle cx="470" cy="120" r="6" fill="#0d1b2e" stroke="#60a5fa" stroke-width="2.5"/>
               <circle cx="760" cy="172" r="6" fill="#0d1b2e" stroke="#60a5fa" stroke-width="2.5"/>
             </svg>

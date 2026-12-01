@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trilha 1 — Fundamentos | Do Zero ao Primeiro Cliente de IA</title>
@@ -60,7 +61,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -79,10 +80,10 @@
     .dark body { background-color: #111827; }
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #FACC15; padding: .5rem 1rem; border-radius: .5rem; }
+    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #6C67BD; padding: .5rem 1rem; border-radius: .5rem; }
     .skip:focus { left: .5rem; top: .5rem; }
     [id] { scroll-margin-top: 88px; }
-    :focus-visible { outline: 3px solid var(--accent-2, #38bdf8); outline-offset: 2px; }
+    :focus-visible { outline: 3px solid var(--accent-2, #697B93); outline-offset: 2px; }
 
     html:not(.dark) body { background-color: #f8fafc; }
     html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
@@ -112,19 +113,19 @@
     html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124, 58, 237, 0.08); }
     html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217, 119, 6, 0.08); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
     .dark .border-dark-600 { border-color: #374151; }
@@ -139,7 +140,7 @@
     }
   </style>
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#FACC15;color:#0c0c10;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/ style="color:#0c0c10;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#6C67BD;color:#0a0a14;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/ style="color:#0a0a14;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
 
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
@@ -212,7 +213,7 @@
             <filter id="t1-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
             <pattern id="t1-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#10b981" opacity="0.12"/></pattern>
             <marker id="t1-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"/></marker>
-            <marker id="t1-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+            <marker id="t1-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
           </defs>
           <rect x="0" y="0" width="1000" height="240" fill="url(#t1-grid)"/>
           <g fill="none" stroke="#34d399" stroke-width="1.8" opacity="0.55">
@@ -222,7 +223,7 @@
             <path d="M196,120 C300,120 320,161 452,161" marker-end="url(#t1-ah)"/>
             <path d="M196,120 C300,120 320,202 452,202" marker-end="url(#t1-ah)"/>
           </g>
-          <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.5">
+          <g fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.5">
             <path d="M588,38  C700,38 720,120 800,120" marker-end="url(#t1-ahc)"/>
             <path d="M588,79  C700,79 720,120 800,120" marker-end="url(#t1-ahc)"/>
             <path d="M588,120 L800,120" marker-end="url(#t1-ahc)"/>
@@ -233,11 +234,11 @@
           <text x="118" y="114" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="18">Sabe construir</text>
           <text x="118" y="136" text-anchor="middle" fill="#a7f3d0" font-family="Inter,sans-serif" font-size="12.5">nunca vendeu</text>
           <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-            <g class="wf-a"><rect x="452" y="22" width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="43" text-anchor="middle" fill="#bfe6ff">qual camada</text></g>
-            <g class="wf-a"><rect x="452" y="63" width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="84" text-anchor="middle" fill="#bfe6ff">qual porta</text></g>
-            <g class="wf-a"><rect x="452" y="104" width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="125" text-anchor="middle" fill="#bfe6ff">qual nicho</text></g>
-            <g class="wf-a"><rect x="452" y="145" width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="166" text-anchor="middle" fill="#bfe6ff">que estrutura</text></g>
-            <g class="wf-a"><rect x="452" y="186" width="136" height="32" rx="9" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="520" y="207" text-anchor="middle" fill="#bfe6ff">que ativo guardar</text></g>
+            <g class="wf-a"><rect x="452" y="22" width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="43" text-anchor="middle" fill="#bfe6ff">qual camada</text></g>
+            <g class="wf-a"><rect x="452" y="63" width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="84" text-anchor="middle" fill="#bfe6ff">qual porta</text></g>
+            <g class="wf-a"><rect x="452" y="104" width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="125" text-anchor="middle" fill="#bfe6ff">qual nicho</text></g>
+            <g class="wf-a"><rect x="452" y="145" width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="166" text-anchor="middle" fill="#bfe6ff">que estrutura</text></g>
+            <g class="wf-a"><rect x="452" y="186" width="136" height="32" rx="9" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="520" y="207" text-anchor="middle" fill="#bfe6ff">que ativo guardar</text></g>
           </g>
           <g filter="url(#t1-glow)"><rect x="800" y="86" width="156" height="68" rx="14" fill="#0e2018" stroke="url(#t1-grad)" stroke-width="2"/></g>
           <text x="878" y="114" text-anchor="middle" fill="#34d399" font-family="Inter,sans-serif" font-weight="600" font-size="17">Negócio</text>

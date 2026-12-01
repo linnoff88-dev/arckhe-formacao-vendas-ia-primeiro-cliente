@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Módulo 4.2 — Entregar, fazer upsell e escalar | Do Zero ao Primeiro Cliente de IA</title>
@@ -60,7 +61,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -79,10 +80,10 @@
     .dark body { background-color: #111827; }
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #FACC15; padding: .5rem 1rem; border-radius: .5rem; }
+    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #6C67BD; padding: .5rem 1rem; border-radius: .5rem; }
     .skip:focus { left: .5rem; top: .5rem; }
     [id] { scroll-margin-top: 88px; }
-    :focus-visible { outline: 3px solid var(--accent-2, #38bdf8); outline-offset: 2px; }
+    :focus-visible { outline: 3px solid var(--accent-2, #697B93); outline-offset: 2px; }
 
     html:not(.dark) body { background-color: #f8fafc; }
     html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
@@ -102,7 +103,7 @@
     html:not(.dark) .bg-blue-500\/10 { background-color: rgba(37, 99, 235, 0.08); }
     html:not(.dark) .text-purple-400 { color: #7c3aed; }
     html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217, 119, 6, 0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217, 119, 6, 0.25); }
@@ -113,13 +114,13 @@
     html:not(.dark) .text-red-400 { color: #b91c1c; }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
     .dark .border-dark-600 { border-color: #374151; }
@@ -134,7 +135,7 @@
     }
   </style>
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#FACC15;color:#0c0c10;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/ style="color:#0c0c10;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#6C67BD;color:#0a0a14;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/ style="color:#0a0a14;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
 
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
@@ -277,34 +278,34 @@
           <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
             <svg viewBox="0 0 1000 280" class="w-full h-auto" role="img" aria-label="Arquitetura do agente em seis peças: a janela de conversa no site envia a mensagem para um ponto de entrada, que passa ao agente. O agente consulta o modelo de linguagem, a memória da conversa e a base de conhecimento do negócio, e pode acionar duas ferramentas em ciano: registrar um contato interessado e abrir um chamado de atendimento">
               <defs>
-                <linearGradient id="m42-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
-                <pattern id="m42-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#f59e0b" opacity="0.12"/></pattern>
+                <linearGradient id="m42-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#AA85B1"/><stop offset="1" stop-color="#6C67BD"/></linearGradient>
+                <pattern id="m42-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#6C67BD" opacity="0.12"/></pattern>
                 <filter id="m42-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-                <marker id="m42-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"/></marker>
-                <marker id="m42-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+                <marker id="m42-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"/></marker>
+                <marker id="m42-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
               </defs>
               <rect x="0" y="0" width="1000" height="280" fill="url(#m42-grid)"/>
               <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
-                <rect x="30" y="112" width="140" height="56" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/><text x="100" y="136" text-anchor="middle" fill="#fde68a">janela no site</text><text x="100" y="155" text-anchor="middle" fill="#fcd34d" font-size="11">o visitante escreve</text>
-                <rect x="210" y="112" width="130" height="56" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/><text x="275" y="136" text-anchor="middle" fill="#fde68a">porta de entrada</text><text x="275" y="155" text-anchor="middle" fill="#fcd34d" font-size="11">recebe a mensagem</text>
+                <rect x="30" y="112" width="140" height="56" rx="12" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/><text x="100" y="136" text-anchor="middle" fill="#AA85B1">janela no site</text><text x="100" y="155" text-anchor="middle" fill="#fcd34d" font-size="11">o visitante escreve</text>
+                <rect x="210" y="112" width="130" height="56" rx="12" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/><text x="275" y="136" text-anchor="middle" fill="#AA85B1">porta de entrada</text><text x="275" y="155" text-anchor="middle" fill="#fcd34d" font-size="11">recebe a mensagem</text>
                 <g filter="url(#m42-glow)"><rect x="390" y="100" width="170" height="80" rx="14" fill="#2a1d06" stroke="url(#m42-grad)" stroke-width="2.5"/></g>
-                <text x="475" y="132" text-anchor="middle" fill="#fbbf24" font-size="16">o agente</text><text x="475" y="154" text-anchor="middle" fill="#fcd34d" font-size="11">decide o que fazer</text>
+                <text x="475" y="132" text-anchor="middle" fill="#AA85B1" font-size="16">o agente</text><text x="475" y="154" text-anchor="middle" fill="#fcd34d" font-size="11">decide o que fazer</text>
 
-                <rect x="380" y="16" width="190" height="40" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/><text x="475" y="41" text-anchor="middle" fill="#fde68a">modelo de linguagem</text>
-                <rect x="180" y="216" width="180" height="44" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/><text x="270" y="243" text-anchor="middle" fill="#fde68a">memória da conversa</text>
-                <rect x="400" y="216" width="180" height="44" rx="10" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/><text x="490" y="243" text-anchor="middle" fill="#fde68a">dados do negócio</text>
+                <rect x="380" y="16" width="190" height="40" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/><text x="475" y="41" text-anchor="middle" fill="#AA85B1">modelo de linguagem</text>
+                <rect x="180" y="216" width="180" height="44" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/><text x="270" y="243" text-anchor="middle" fill="#AA85B1">memória da conversa</text>
+                <rect x="400" y="216" width="180" height="44" rx="10" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/><text x="490" y="243" text-anchor="middle" fill="#AA85B1">dados do negócio</text>
 
-                <g class="wf-a"><rect x="700" y="60" width="230" height="48" rx="10" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="815" y="90" text-anchor="middle" fill="#bfe6ff">registrar interessado</text></g>
-                <g class="wf-a"><rect x="700" y="168" width="230" height="48" rx="10" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/><text x="815" y="198" text-anchor="middle" fill="#bfe6ff">abrir chamado</text></g>
+                <g class="wf-a"><rect x="700" y="60" width="230" height="48" rx="10" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="815" y="90" text-anchor="middle" fill="#bfe6ff">registrar interessado</text></g>
+                <g class="wf-a"><rect x="700" y="168" width="230" height="48" rx="10" fill="#0e1b26" stroke="#697B93" stroke-width="2"/><text x="815" y="198" text-anchor="middle" fill="#bfe6ff">abrir chamado</text></g>
               </g>
-              <g fill="none" stroke="#fbbf24" stroke-width="1.8" opacity="0.6">
+              <g fill="none" stroke="#AA85B1" stroke-width="1.8" opacity="0.6">
                 <path d="M170,140 L206,140" marker-end="url(#m42-ah)"/>
                 <path d="M340,140 L386,140" marker-end="url(#m42-ah)"/>
                 <path d="M475,100 L475,60" marker-end="url(#m42-ah)"/>
                 <path d="M440,180 L330,212" marker-end="url(#m42-ah)"/>
                 <path d="M490,180 L490,212" marker-end="url(#m42-ah)"/>
               </g>
-              <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.7">
+              <g fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.7">
                 <path d="M560,124 C640,124 640,84 696,84" marker-end="url(#m42-ahc)"/>
                 <path d="M560,156 C640,156 640,192 696,192" marker-end="url(#m42-ahc)"/>
               </g>
@@ -522,25 +523,25 @@ Devolva a instruçêo pronta para colar, sem comentários seus em volta.</pre>
           <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
             <svg viewBox="0 0 1000 230" class="w-full h-auto" role="img" aria-label="Espiral de crescimento em quatro voltas: entrega bem feita gera depoimento, o depoimento reduz o risco percebido, o risco menor permite preço maior, e o preço maior financia entregas melhores. A última seta volta ao começo, fechando o ciclo em ciano">
               <defs>
-                <pattern id="m42b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#f59e0b" opacity="0.12"/></pattern>
+                <pattern id="m42b-grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r="1.3" fill="#6C67BD" opacity="0.12"/></pattern>
                 <filter id="m42b-glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-                <marker id="m42b-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#fbbf24"/></marker>
-                <marker id="m42b-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"/></marker>
+                <marker id="m42b-ah" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#AA85B1"/></marker>
+                <marker id="m42b-ahc" markerWidth="9" markerHeight="9" refX="6.5" refY="4.5" orient="auto"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"/></marker>
               </defs>
               <rect x="0" y="0" width="1000" height="230" fill="url(#m42b-grid)"/>
               <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
-                <rect x="40" y="70" width="180" height="52" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/><text x="130" y="101" text-anchor="middle" fill="#fde68a">entrega bem feita</text>
-                <rect x="270" y="70" width="180" height="52" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/><text x="360" y="101" text-anchor="middle" fill="#fde68a">depoimento</text>
-                <rect x="500" y="70" width="180" height="52" rx="12" fill="#2a1d06" stroke="#fbbf24" stroke-width="2"/><text x="590" y="101" text-anchor="middle" fill="#fde68a">risco percebido cai</text>
-                <g filter="url(#m42b-glow)"><rect x="730" y="70" width="200" height="52" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/></g>
+                <rect x="40" y="70" width="180" height="52" rx="12" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/><text x="130" y="101" text-anchor="middle" fill="#AA85B1">entrega bem feita</text>
+                <rect x="270" y="70" width="180" height="52" rx="12" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/><text x="360" y="101" text-anchor="middle" fill="#AA85B1">depoimento</text>
+                <rect x="500" y="70" width="180" height="52" rx="12" fill="#2a1d06" stroke="#AA85B1" stroke-width="2"/><text x="590" y="101" text-anchor="middle" fill="#AA85B1">risco percebido cai</text>
+                <g filter="url(#m42b-glow)"><rect x="730" y="70" width="200" height="52" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="2"/></g>
                 <text x="830" y="101" text-anchor="middle" fill="#bfe6ff">preço maior</text>
               </g>
-              <g fill="none" stroke="#fbbf24" stroke-width="1.8" opacity="0.6">
+              <g fill="none" stroke="#AA85B1" stroke-width="1.8" opacity="0.6">
                 <path d="M220,96 L266,96" marker-end="url(#m42b-ah)"/>
                 <path d="M450,96 L496,96" marker-end="url(#m42b-ah)"/>
                 <path d="M680,96 L726,96" marker-end="url(#m42b-ah)"/>
               </g>
-              <g fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.7">
+              <g fill="none" stroke="#697B93" stroke-width="1.8" opacity="0.7">
                 <path d="M830,122 C830,190 200,190 130,160 L130,126" marker-end="url(#m42b-ahc)"/>
               </g>
               <text x="500" y="212" text-anchor="middle" fill="#9ad6ff" font-family="Inter,sans-serif" font-size="12">o preço maior financia a entrega seguinte, que gera a prova seguinte</text>

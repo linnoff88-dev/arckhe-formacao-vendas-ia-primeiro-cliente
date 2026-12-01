@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Módulo 3.1 — Sistema de prospecçêo fria e lista que converte | Do Zero ao Primeiro Cliente de IA</title>
@@ -60,7 +61,7 @@
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../assets/learn.css">
@@ -79,10 +80,10 @@
     .dark body { background-color: #111827; }
     .topic-explanation { display: none; }
     .topic-explanation.active { display: block; }
-    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #FACC15; padding: .5rem 1rem; border-radius: .5rem; }
+    .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #111827; color: #6C67BD; padding: .5rem 1rem; border-radius: .5rem; }
     .skip:focus { left: .5rem; top: .5rem; }
     [id] { scroll-margin-top: 88px; }
-    :focus-visible { outline: 3px solid var(--accent-2, #38bdf8); outline-offset: 2px; }
+    :focus-visible { outline: 3px solid var(--accent-2, #697B93); outline-offset: 2px; }
 
     html:not(.dark) body { background-color: #f8fafc; }
     html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
@@ -106,20 +107,20 @@
     html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
     html:not(.dark) .hover\:bg-purple-500\/30:hover { background-color: rgba(124, 58, 237, 0.18); }
     html:not(.dark) .bg-purple-900\/20 { background-color: rgba(124, 58, 237, 0.08); }
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .bg-red-900\/20 { background-color: rgba(220, 38, 38, 0.08); }
     html:not(.dark) .border-red-500\/30 { border-color: rgba(220, 38, 38, 0.25); }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
 
     .dark .border-dark-600 { border-color: #374151; }
@@ -134,7 +135,7 @@
     }
   </style>
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#FACC15;color:#0c0c10;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/ style="color:#0c0c10;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-nova-versao" style="position:relative;z-index:9998;background:#6C67BD;color:#0a0a14;font:600 14px/1.4 Sora,Inter,system-ui,sans-serif;padding:10px 16px;text-align:center">Este curso tem uma versêo nova, mais direta, com prática e conversa simulada. <a href="https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/ style="color:#0a0a14;text-decoration:underline;font-weight:700">Abrir a versêo nova →</a></div>
 
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
@@ -236,7 +237,7 @@
               <rect x="0" y="0" width="1000" height="220" fill="url(#m31-grid)"/>
               <g font-family="Inter,sans-serif" font-size="13" font-weight="600">
                 <text x="150" y="42" text-anchor="end" fill="#e9d5ff">ligaçêo</text>
-                <g filter="url(#m31-glow)"><rect x="170" y="24" width="110" height="26" rx="7" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/></g>
+                <g filter="url(#m31-glow)"><rect x="170" y="24" width="110" height="26" rx="7" fill="#0e1b26" stroke="#697B93" stroke-width="2"/></g>
                 <text x="300" y="42" fill="#bfe6ff">segundos</text>
 
                 <text x="150" y="90" text-anchor="end" fill="#e9d5ff">mensagem</text>
@@ -349,7 +350,7 @@
                 <rect x="230" y="86" width="160" height="60" rx="12" fill="#1a1230" stroke="#c084fc" stroke-width="2"/><text x="310" y="112" text-anchor="middle" fill="#e9d5ff">tem movimento?</text><text x="310" y="132" text-anchor="middle" fill="#d8b4fe" font-size="11">site com visitas</text>
                 <rect x="440" y="86" width="160" height="60" rx="12" fill="#1a1230" stroke="#c084fc" stroke-width="2"/><text x="520" y="112" text-anchor="middle" fill="#e9d5ff">falta canal?</text><text x="520" y="132" text-anchor="middle" fill="#d8b4fe" font-size="11">só telefone e formulário</text>
                 <rect x="650" y="86" width="160" height="60" rx="12" fill="#1a1230" stroke="#c084fc" stroke-width="2"/><text x="730" y="112" text-anchor="middle" fill="#e9d5ff">acho o dono?</text><text x="730" y="132" text-anchor="middle" fill="#d8b4fe" font-size="11">nome de quem decide</text>
-                <g filter="url(#m31b-glow)"><rect x="855" y="86" width="120" height="60" rx="12" fill="#0e1b26" stroke="#38bdf8" stroke-width="2"/></g>
+                <g filter="url(#m31b-glow)"><rect x="855" y="86" width="120" height="60" rx="12" fill="#0e1b26" stroke="#697B93" stroke-width="2"/></g>
                 <text x="915" y="112" text-anchor="middle" fill="#bfe6ff">qualificadas</text><text x="915" y="132" text-anchor="middle" fill="#9ad6ff" font-size="11">~20</text>
               </g>
               <g fill="none" stroke="#c084fc" stroke-width="1.8" opacity="0.6">
@@ -486,7 +487,7 @@
             </div>
           </div>
           <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
-            <div class="bg-dark-800 rounded-xl border border-dark-600 p-4"><div class="w-full h-2 rounded-full mb-3" style="background:#eab308"></div><h4 class="font-bold text-neutral-200 text-sm mb-1">Amarelo</h4><p class="text-xs text-neutral-400">Nêo atendeu. Volta na lista de amanhê.</p></div>
+            <div class="bg-dark-800 rounded-xl border border-dark-600 p-4"><div class="w-full h-2 rounded-full mb-3" style="background:#6c67bd"></div><h4 class="font-bold text-neutral-200 text-sm mb-1">Amarelo</h4><p class="text-xs text-neutral-400">Nêo atendeu. Volta na lista de amanhê.</p></div>
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-4"><div class="w-full h-2 rounded-full mb-3" style="background:#dc2626"></div><h4 class="font-bold text-neutral-200 text-sm mb-1">Vermelho</h4><p class="text-xs text-neutral-400">Nêo tem interesse. Sai da lista, sem drama.</p></div>
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-4"><div class="w-full h-2 rounded-full mb-3" style="background:#2563eb"></div><h4 class="font-bold text-neutral-200 text-sm mb-1">Azul</h4><p class="text-xs text-neutral-400">Pediu para ligar depois. Anote o dia e a hora.</p></div>
             <div class="bg-dark-800 rounded-xl border border-dark-600 p-4"><div class="w-full h-2 rounded-full mb-3" style="background:#16a34a"></div><h4 class="font-bold text-neutral-200 text-sm mb-1">Verde</h4><p class="text-xs text-neutral-400">Reuniêo marcada. É o único número que importa.</p></div>
