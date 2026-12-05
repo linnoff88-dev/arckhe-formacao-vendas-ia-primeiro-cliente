@@ -12,7 +12,7 @@ Plano completo do curso em `COURSE_PLAN.md`.
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/cursos/254-formacao-vendas-com-ia-4-do-zero-ao-primeiro-cliente-de-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-primeiro-cliente/)
 <!-- /arckhe-backlink:v1 -->
